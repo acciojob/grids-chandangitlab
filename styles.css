@@ -9,9 +9,7 @@
   height: 200px;
 }
 
-.col-md-4,
-.col-md-8,
-.col-sm-6 {
+.col-md-4, .col-md-8, .col-sm-6 {
   border: 2px dotted rgb(38, 38, 43);
 }
 
